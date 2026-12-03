@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-02T06:16:58.964Z",
-  "lastSyncAt": "02/12/2026 às 03:16:58",
-  "formattedDate": "02/12/2026 às 03:16:58",
+  "lastSync": "2026-12-03T10:48:53.565Z",
+  "lastSyncAt": "03/12/2026 às 07:48:53",
+  "formattedDate": "03/12/2026 às 07:48:53",
   "status": "SUCCESS",
   "candidatesCount": 38,
   "recordsUpdated": 38,
@@ -9,10 +9,10 @@
     {
       "name": "Câmara dos Deputados (Dados Abertos v2)",
       "url": "https://dadosabertos.camara.leg.br/api/v2/deputados?siglaUf=SP&ordem=ASC&ordenarPor=nome",
-      "status": "OFFLINE",
-      "httpStatus": 0,
-      "message": "Falha na requisição: The operation was aborted due to timeout",
-      "checkedAt": "2026-12-02T06:16:53.953Z"
+      "status": "ONLINE",
+      "httpStatus": 200,
+      "message": "Serviço operacional e acessível via HTTP/REST.",
+      "checkedAt": "2026-12-03T10:48:51.059Z"
     },
     {
       "name": "Senado Federal (Dados Abertos Legis)",
@@ -20,7 +20,7 @@
       "status": "ONLINE",
       "httpStatus": 200,
       "message": "Serviço operacional e acessível via HTTP/REST.",
-      "checkedAt": "2026-12-02T06:16:55.955Z"
+      "checkedAt": "2026-12-03T10:48:52.218Z"
     },
     {
       "name": "Wikipédia em Português (REST API v1)",
@@ -28,7 +28,7 @@
       "status": "ONLINE",
       "httpStatus": 200,
       "message": "Serviço operacional e acessível via HTTP/REST.",
-      "checkedAt": "2026-12-02T06:16:56.067Z"
+      "checkedAt": "2026-12-03T10:48:52.655Z"
     },
     {
       "name": "TSE DivulgaCandContas (Justiça Eleitoral)",
@@ -36,11 +36,11 @@
       "status": "OFFLINE",
       "httpStatus": 403,
       "message": "HTTP 403",
-      "checkedAt": "2026-12-02T06:16:56.324Z"
+      "checkedAt": "2026-12-03T10:48:52.761Z"
     }
   ],
   "sources": [
-    "Câmara dos Deputados (Dados Abertos v2) (OFFLINE)",
+    "Câmara dos Deputados (Dados Abertos v2) (ONLINE)",
     "Senado Federal (Dados Abertos Legis) (ONLINE)",
     "Wikipédia em Português (REST API v1) (ONLINE)",
     "TSE DivulgaCandContas (Justiça Eleitoral) (OFFLINE)"
