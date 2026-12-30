@@ -1,7 +1,7 @@
 {
-  "lastSync": "2026-12-29T16:52:31.722Z",
-  "lastSyncAt": "29/12/2026 às 13:52:31",
-  "formattedDate": "29/12/2026 às 13:52:31",
+  "lastSync": "2026-12-30T19:00:35.153Z",
+  "lastSyncAt": "30/12/2026 às 16:00:35",
+  "formattedDate": "30/12/2026 às 16:00:35",
   "status": "SUCCESS",
   "candidatesCount": 38,
   "recordsUpdated": 38,
@@ -12,7 +12,7 @@
       "status": "ONLINE",
       "httpStatus": 200,
       "message": "Serviço operacional e acessível via HTTP/REST.",
-      "checkedAt": "2026-12-29T16:52:24.155Z"
+      "checkedAt": "2026-12-30T19:00:31.565Z"
     },
     {
       "name": "Senado Federal (Dados Abertos Legis)",
@@ -20,7 +20,7 @@
       "status": "ONLINE",
       "httpStatus": 200,
       "message": "Serviço operacional e acessível via HTTP/REST.",
-      "checkedAt": "2026-12-29T16:52:25.864Z"
+      "checkedAt": "2026-12-30T19:00:33.155Z"
     },
     {
       "name": "Wikipédia em Português (REST API v1)",
@@ -28,7 +28,7 @@
       "status": "ONLINE",
       "httpStatus": 200,
       "message": "Serviço operacional e acessível via HTTP/REST.",
-      "checkedAt": "2026-12-29T16:52:26.154Z"
+      "checkedAt": "2026-12-30T19:00:33.212Z"
     },
     {
       "name": "TSE DivulgaCandContas (Justiça Eleitoral)",
@@ -36,7 +36,7 @@
       "status": "OFFLINE",
       "httpStatus": 403,
       "message": "HTTP 403",
-      "checkedAt": "2026-12-29T16:52:26.383Z"
+      "checkedAt": "2026-12-30T19:00:33.357Z"
     }
   ],
   "sources": [
